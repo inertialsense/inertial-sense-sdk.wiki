@@ -1,11 +1,20 @@
 # Support Videos
 
+##uINS Firmware
+
+<a href="https://www.loom.com/share/a501fa2344ad4a74a32ad1fcb3aebc88"> <p>Bootloader and Firmware Upgrading and Downgrading - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/a501fa2344ad4a74a32ad1fcb3aebc88-with-play.gif"> </a>
+
+<a href="https://www.loom.com/share/479548c6c48b4007be6b1e4d2810edd2"> <p>Bootloader/Firmware EvalTool 1.8.0 - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/479548c6c48b4007be6b1e4d2810edd2-with-play.gif"> </a>
+
 ## uINS Communication
 
+<a href="https://www.loom.com/share/5e3445ce6af84fe2a6953fbf83549179"> <p>Rugged RS232 Communication - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/5e3445ce6af84fe2a6953fbf83549179-with-play.gif"> </a>
 
 ## Using GPS Compassing
+<a href="https://www.loom.com/share/6f4044e4725044eebbf89af444b84f06"> <p>GPS Compassing Demo - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/6f4044e4725044eebbf89af444b84f06-with-play.gif"> </a>
 
 ### GPS Compassing STATIC - Special Case
+
 <a href="https://www.loom.com/share/15940d39865d478899161a7bf0f2f8ca"> <p>GPS compassing STATIC Setup -Special case - Part 1 - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/15940d39865d478899161a7bf0f2f8ca-with-play.gif"> </a>
 
 <a href="https://www.loom.com/share/d1d1dbcb3c90467b8dc9bf14a4803814"> <p>GPS Compassing STATIC - Special Case Part 2 - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/d1d1dbcb3c90467b8dc9bf14a4803814-with-play.gif"> </a>
