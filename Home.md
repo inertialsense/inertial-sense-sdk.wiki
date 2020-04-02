@@ -1,10 +1,10 @@
 # Support Videos
 
-##uINS Hardware
+## uINS Hardware
 
 <a href="https://www.loom.com/share/32f8503a122d46989bef781ba931962f"> <p>EVB2 Getting Started - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/32f8503a122d46989bef781ba931962f-with-play.gif"> </a>
 
-##uINS Firmware
+## uINS Firmware
 
 <a href="https://www.loom.com/share/a501fa2344ad4a74a32ad1fcb3aebc88"> <p>Bootloader and Firmware Upgrading and Downgrading - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/a501fa2344ad4a74a32ad1fcb3aebc88-with-play.gif"> </a>
 
@@ -15,7 +15,7 @@
 ## Using GPS Compassing
 <a href="https://www.loom.com/share/6f4044e4725044eebbf89af444b84f06"> <p>GPS Compassing Demo - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/6f4044e4725044eebbf89af444b84f06-with-play.gif"> </a>
 
-### GPS Compassing STATIC - Special Case
+### GPS Compassing STATIC - Special Case (2 Parts)
 
 <a href="https://www.loom.com/share/15940d39865d478899161a7bf0f2f8ca"> <p>GPS compassing STATIC Setup -Special case - Part 1 - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/15940d39865d478899161a7bf0f2f8ca-with-play.gif"> </a>
 
