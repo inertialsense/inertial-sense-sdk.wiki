@@ -1,10 +1,12 @@
 # Support Videos
 
+##uINS Hardware
+
+<a href="https://www.loom.com/share/32f8503a122d46989bef781ba931962f"> <p>EVB2 Getting Started - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/32f8503a122d46989bef781ba931962f-with-play.gif"> </a>
+
 ##uINS Firmware
 
 <a href="https://www.loom.com/share/a501fa2344ad4a74a32ad1fcb3aebc88"> <p>Bootloader and Firmware Upgrading and Downgrading - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/a501fa2344ad4a74a32ad1fcb3aebc88-with-play.gif"> </a>
-
-<a href="https://www.loom.com/share/479548c6c48b4007be6b1e4d2810edd2"> <p>Bootloader/Firmware EvalTool 1.8.0 - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/479548c6c48b4007be6b1e4d2810edd2-with-play.gif"> </a>
 
 ## uINS Communication
 
