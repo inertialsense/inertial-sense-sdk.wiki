@@ -1,7 +1,7 @@
 # Support Videos
 
 ## uINS Hardware
-
+<a href="https://www.loom.com/share/3e7f94898041452c91b9a21517761c74"> <p>20 May, 2020 - Loom Recording - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/3e7f94898041452c91b9a21517761c74-with-play.gif"> </a>
 <a href="https://www.loom.com/share/32f8503a122d46989bef781ba931962f"> <p>EVB2 Getting Started - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/32f8503a122d46989bef781ba931962f-with-play.gif"> </a>
 
 ## uINS Firmware
