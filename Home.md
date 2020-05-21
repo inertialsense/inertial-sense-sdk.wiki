@@ -1,7 +1,7 @@
 # Support Videos
 
 ## uINS Hardware
-
+<a href="https://www.loom.com/share/c0b0ab0115d24286bb286104e0e1b2d8"> <p>AHRS alignment with no GPS - Mag interference - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/c0b0ab0115d24286bb286104e0e1b2d8-with-play.gif"> </a>
 <a href="https://www.loom.com/share/32f8503a122d46989bef781ba931962f"> <p>EVB2 Getting Started - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/32f8503a122d46989bef781ba931962f-with-play.gif"> </a>
 
 ## uINS Firmware
