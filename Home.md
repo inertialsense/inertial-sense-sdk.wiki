@@ -25,6 +25,6 @@
 
 <a href="https://www.loom.com/share/e2dd4e1d60c64c29a8313c6453ecf303"> <p>Switching between RTK - GPS and GPS Compassing - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/e2dd4e1d60c64c29a8313c6453ecf303-with-play.gif"> </a>
 
-##CLTool
+## CLTool
 
-<a href="https://www.loom.com/share/87ac98e06cb146f9a45594c9ba1fdc32"> <p>(3) | Loom | Free Screen & Video Recording Software - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/87ac98e06cb146f9a45594c9ba1fdc32-with-play.gif"> </a>
+<a href="https://www.loom.com/share/87ac98e06cb146f9a45594c9ba1fdc32"> <p>CLTool Demonstration and Setup - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/87ac98e06cb146f9a45594c9ba1fdc32-with-play.gif"> </a>
