@@ -1,7 +1,7 @@
 # Support Videos
 
-## EVB2 F9P Multi-Band GNSS RTK Base/Rover 
-<a href="https://www.loom.com/share/0c6ac51c51e248e6ace625b760b8ad13"> <p>Using the EVB-2 with ublox ZED-F9P multi-band GNSS receiver in RTK Rover/Base mode - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/0c6ac51c51e248e6ace625b760b8ad13-with-play.gif"> </a>
+## EVB2 F9P Multi-Band GNSS RTK Position Base/Rover 
+<a href="https://www.loom.com/share/0c6ac51c51e248e6ace625b760b8ad13"> <p>Using the EVB-2 with ublox ZED-F9P multi-band GNSS receiver in RTK positioning in Rover/Base mode - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/0c6ac51c51e248e6ace625b760b8ad13-with-play.gif"> </a>
 
 ## EVB2 F9P Multi-Band GNSS RTK Compassing 
 <a href="https://www.loom.com/share/10c7bed274894e9eab30421ed65664de"> <p>Using the EVB-2 with dual ublox ZED-F9P multi-band GNSS receivers in RTK compassing moving base mode - Watch Video</p> <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/10c7bed274894e9eab30421ed65664de-with-play.gif"> </a>
